@@ -62,6 +62,9 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/packages", "/api/packages/*",
                                 "/api/packages/*/availability", "/api/packages/*/quote",
                                 "/api/parks").permitAll()
+                        .requestMatchers("/api", "/api/**").authenticated()
+                        .requestMatchers(HttpMethod.GET, FrontendRoutes.PATHS).permitAll()
+                        .requestMatchers(HttpMethod.GET, "/index.html", "/assets/**", "/favicon.svg").permitAll()
                         .anyRequest().authenticated())
                 .exceptionHandling(ex -> ex
                         .authenticationEntryPoint((request, response, authException) ->
