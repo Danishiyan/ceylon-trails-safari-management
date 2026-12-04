@@ -7,6 +7,20 @@ permits, payments and refunds in rupees or dollars, and an analytics dashboard.
 
 Anyone can browse the site; an account is only needed at the moment a traveller reserves seats.
 
+**🌐 Live demo:** [ceylon-trails.onrender.com](https://ceylon-trails.onrender.com) — free hosting, so the first
+visit after a quiet period can take about 2 minutes while the server wakes up.
+
+> ⚠️ **Demo site.** Please don't enter real personal details. Payments are simulated; no real money is taken.
+
+![Ceylon Trails home page](docs/screenshots/home.png)
+
+![Safari catalogue with live packages and prices](docs/screenshots/safaris.png)
+
+**Team project** — built by a team of six for a SLIIT Year 2 module. Full team and history:
+[it25103191/Y2-S1-MLB-B11G2-05](https://github.com/it25103191/Y2-S1-MLB-B11G2-05).
+My part was the safari package catalogue and the booking backend, including the Observer pattern for
+booking changes, plus the Render deployment — see [MY_CONTRIBUTION.md](MY_CONTRIBUTION.md).
+
 ---
 
 ## Host Ceylon Trails on Render
