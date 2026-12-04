@@ -36,6 +36,7 @@ public class AppProperties {
     @Setter
     public static class Seed {
         private boolean enabled = true;
+        private boolean catalogueOnly = false;
     }
 
     @Getter

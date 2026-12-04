@@ -99,6 +99,15 @@ public class DataSeeder implements ApplicationRunner {
     @Override
     @Transactional
     public void run(ApplicationArguments args) {
+        if (props.getSeed().isCatalogueOnly()) {
+            if (parks.count() == 0 && packages.count() == 0) {
+                seedPackages(seedParks());
+            }
+            if (exchangeRates.count() == 0) {
+                exchangeRates.save(new ExchangeRate(Currency.LKR, DEFAULT_LKR_RATE));
+            }
+            return;
+        }
         if (!props.getSeed().isEnabled()) {
             log.info("Seeding disabled (safari.seed.enabled=false)");
             return;

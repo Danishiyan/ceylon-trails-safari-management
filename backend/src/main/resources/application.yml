@@ -1,5 +1,5 @@
 server:
-  port: 8080
+  port: ${PORT:8080}
 
 spring:
   application:
@@ -9,10 +9,9 @@ spring:
     url: ${SAFARI_DB_URL:jdbc:sqlserver://localhost:1433;databaseName=ceylon_trails;encrypt=true;trustServerCertificate=true}
     username: ${SAFARI_DB_USER:sa}
     password: ${SAFARI_DB_PASSWORD:}
-    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
     hikari:
-      maximum-pool-size: 10
-      minimum-idle: 2
+      maximum-pool-size: 5
+      minimum-idle: 0
       connection-timeout: 30000
       pool-name: SafariHikariPool
 
@@ -42,6 +41,7 @@ safari:
     allowed-origins: ${SAFARI_CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
   seed:
     enabled: ${SAFARI_SEED_ENABLED:true}
+    catalogue-only: ${SAFARI_SEED_CATALOGUE_ONLY:false}
   permits:
     expiry-warning-days: ${SAFARI_PERMIT_WARNING_DAYS:30}
   payments:
