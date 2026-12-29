@@ -20,6 +20,7 @@ visit after a quiet period can take about 2 minutes while the server wakes up.
 [it25103191/Y2-S1-MLB-B11G2-05](https://github.com/it25103191/Y2-S1-MLB-B11G2-05).
 My part was the safari package catalogue and the booking backend, including the Observer pattern for
 booking changes, plus the Render deployment — see [MY_CONTRIBUTION.md](MY_CONTRIBUTION.md).
+The booking rules also exist as tested SQL for MySQL, in [`database/`](database/).
 
 ---
 

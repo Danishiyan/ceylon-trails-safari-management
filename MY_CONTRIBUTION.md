@@ -28,6 +28,10 @@ which passes a `BookingEvent` to each registered `BookingObserver`:
 
 A new reaction to a booking change is just another observer class; `BookingService` does not change.
 
+**Booking database in SQL** ([`database/`](database/)): the tables of my module for MySQL 8.0, with procedures and triggers
+that stop overbooking, also when many people book at the same moment, plus 15 SQL tests. It started as my individual part of
+the database assignment. The live app doesn't run on it: there, `BookingService` checks the seats in Java.
+
 **Deployment (3 Dec 2026, my addition after the module):** packaged the React site and the API in
 one Docker image, added a Render Blueprint (`render.yaml`) and PostgreSQL (Neon) support, so the
 project runs live at https://ceylon-trails.onrender.com.
